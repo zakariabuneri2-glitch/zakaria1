@@ -1,0 +1,442 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f1f0;
+    color: #17151c;
+    
+}
+
+/* =========================
+   SECTION 1: HOME
+========================= */
+
+.hero {
+    height: 540px;
+    background: rgba(255, 240, 241, 0.99);
+    position: relative;
+    overflow: visible;
+    z-index: 2;
+}
+
+.navbar {
+    width: 90%;
+    margin: auto;
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 5;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 15px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #17151c;
+    font-size: 12px;
+}
+
+.contact-btn {
+    background: #293ff0;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+}
+
+.hero-content {
+    position: absolute;
+    top: 34%;
+    left: 50%;
+    transform: translate(-50%, -20%);
+    text-align: center;
+    z-index: 3;
+    width: 90%;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #555;
+}
+
+.social {
+    margin-top: 45px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    font-weight:700;
+    font-size:22;
+    
+}
+
+.social a {
+    color:#2459a9;
+    text-decoration: none;
+    font-weight: bold;
+    font-size:22;
+}
+
+/* Purple polygon on right */
+.hero-purple-shape {
+    position: absolute;
+    right: -20px;
+    top: 80px;
+    width: 75px;
+    height: 140px;
+    background: #c77af3;
+    clip-path: polygon(100% 0, 100% 100%, 35% 85%, 0 35%, 40% 5%);
+}
+
+/* BLUE SHAPE - CONNECTED TO BOTH SECTIONS */
+.hero-blue-shape {
+    position: absolute;
+    left: -20px;
+    bottom: -130px;
+
+    width: 140px;
+    height: 290px;
+
+    background:#2349ff;
+
+    clip-path: polygon(
+        0% 0%,
+        0% 0%,
+        15% 0%,
+        70% 18%,
+        95% 55%,
+        50% 88%,
+        15% 98%,
+        12% 82%
+    );
+
+    z-index: 10;
+}
+
+/* FRESHTODOOR SECTION */
+.fresh {
+    background: #160b42;
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+
+/* =========================
+   COMMON PROJECT SECTIONS
+========================= */
+
+.project {
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 40px 8%;
+    position: relative;
+    overflow: hidden;
+}
+
+.project-info {
+    position: relative;
+    z-index: 2;
+}
+
+.project-info h2 {
+    font-size: 28px;
+    margin: 12px 0 8px;
+}
+
+.project-info p {
+    font-size: 12px;
+    color: #555;
+}
+
+.tag {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    display: inline-block;
+}
+
+.orange {
+    background:rgba(242, 106, 44, 1);
+    color: white;
+}
+
+.brown {
+    background: #b58a73;
+    color: white;
+}
+
+.project-image {
+    position: relative;
+    z-index: 2;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+
+/* =========================
+   SECTION 2: FRESHTODOOR
+========================= */
+
+
+.fresh {
+    background: #160b42;
+    color: white;
+}
+
+.fresh .project-info p {
+    color: #ddd;
+}
+
+.fresh-circle {
+    position: absolute;
+    width: 330px;
+    height: 330px;
+    background: #bd65ee;
+    border-radius: 50%;
+    left: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.phone-image {
+    width: 350px;
+    height: 340px;
+    left: -160px;
+}
+
+
+/* =========================
+   SECTION 3: E-COMMART
+========================= */
+
+.ecommerce {
+    background: #f5f1ef;
+    color: #17151c;
+}
+
+.ecommerce-image {
+    width: 48%;
+    height: 340px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.e-ComMart-circle {
+    position: absolute;
+    width: 300px;
+    height: 285px;
+    border-radius: 50%;
+    background: rgba(83, 69, 65, 1);
+    right: 34%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.ecommerce-image img {
+    object-fit: cover;
+    width:600px;
+    height:299px;
+    
+    
+}
+
+
+/* =========================
+   SECTION 4: HEALTH LINK
+========================= */
+
+.health {
+    background: #777bf7;
+    color: white;
+    border: 4px solid #3989ff;
+}
+
+.tag-orange {
+    background: rgba(248, 184, 148, 1);
+    color: rgb(0, 0, 0);
+    border-radius: 20px;
+
+    
+}
+
+
+.health .project-info p {
+    color: white;
+    
+}
+
+.health-circle {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: rgba(248, 184, 148, 1);
+    left: 14%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.health-image {
+    width: 350px;
+    height: 370px;
+    right:100px;
+}
+
+
+/* =========================
+   SECTION 5: THANK YOU
+========================= */
+
+.thankyou {
+    background: white;
+    padding: 45px 8%;
+    min-height: 370px;
+    border: 3px solid #3989ff;
+}
+
+.thankyou-content {
+    min-height: 280px;
+    /* border: 2px solid #3989ff; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    gap: 25px;
+}
+
+.thankyou-text {
+    width: 55%;
+}
+
+.thankyou-text h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.thankyou-text p {
+    font-size: 14px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.portrait {
+    width: 40%;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 700px) {
+
+    .hero {
+        height: 450px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .project {
+        height: auto;
+        min-height: 500px;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 25px;
+        padding: 40px 20px;
+    }
+
+    .fresh-circle {
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 260px;
+        height: 260px;
+    }
+
+    .phone-image,
+    .health-image {
+        width: 85%;
+        height: 280px;
+    }
+
+    .ecommerce-image {
+        width: 90%;
+        height: 250px;
+    }
+
+    .health-circle {
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 250px;
+        height: 250px;
+    }
+
+    .thankyou-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .thankyou-text,
+    .portrait {
+        width: 100%;
+    }
+
+    .portrait {
+        height: 250px;
+    }
+
+}
